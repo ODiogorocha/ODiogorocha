@@ -106,12 +106,6 @@ Currently expanding my skills through real-world challenges and academic researc
 
 ###
 
-##  Freelance
-
-<p align="center">
-<img src="https://img.shields.io/badge/UpWork-6FDA44?style=for-the-badge&logo=Upwork&logoColor=white"/>
-</p>
-
 ---
 
 
